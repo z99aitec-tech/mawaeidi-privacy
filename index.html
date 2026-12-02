@@ -94,12 +94,12 @@
 
       <h3>1. الملخص</h3>
       <p class="notice">
-        لا يجمع مواعيدي بياناتك الشخصية، ولا يرسل مواعيدك إلى خادم، ولا يشاركها مع أي طرف.
+        لا يجمع مواعيدي بياناتك الشخصية ولا يرسل مواعيدك إلى خوادم المطوّر أو إلى جهات خارجية.
         لا يحتوي التطبيق على إعلانات أو تتبع إعلاني أو تحليلات استخدام.
       </p>
 
       <h3>2. البيانات المحفوظة على جهازك</h3>
-      <p>يحفظ التطبيق محليًا على الجهاز فقط:</p>
+      <p>يحفظ التطبيق البيانات الآتية في مساحة التطبيق على الجهاز:</p>
       <ul>
         <li>عناوين المواعيد وملاحظاتها وتواريخها وأوقاتها وألوانها وإعدادات المنبّه.</li>
         <li>تفضيلات التقويم، وبداية الأسبوع، ونظام عرض الوقت، وحالة إعداد التطبيق.</li>
@@ -111,7 +111,7 @@
       </p>
 
       <h3>3. الإشعارات والمنبّه</h3>
-      <p>يستخدم مواعيدي الصلاحيات الآتية فقط للمواعيد التي ينشئها المستخدم:</p>
+      <p>على Android، يستخدم مواعيدي الصلاحيات الآتية للمواعيد التي ينشئها المستخدم:</p>
       <ul>
         <li><strong>الإشعارات:</strong> لعرض التنبيه وأزرار التحكم بالرنين.</li>
         <li><strong>المنبّه الدقيق:</strong> لبدء رنين الموعد في الوقت الذي حدده المستخدم.</li>
@@ -119,7 +119,12 @@
         <li><strong>العمل عند بدء التشغيل:</strong> لإعادة جدولة المنبّهات بعد إعادة تشغيل الهاتف.</li>
       </ul>
       <p>
-        قد يظهر عنوان الموعد على شاشة القفل عند الرنين، وقد يكون مرئيًا لمن ينظر إلى الجهاز.
+        على iPhone وiPad بنظام iOS أو iPadOS 26 فأحدث، يستخدم مواعيدي AlarmKit بعد إذنك لجدولة منبّه النظام.
+        إذا لم يتوفر AlarmKit أو تعذّرت جدولة المنبّه، يمكن للتطبيق جدولة إشعار محلي بحسب إذن الإشعارات.
+        يعالج نظام Apple بيانات الجدولة على الجهاز، ومنها عنوان الموعد ووقت التنبيه.
+      </p>
+      <p>
+        قد يظهر عنوان الموعد في المنبّه أو الإشعار على شاشة القفل، وقد يكون مرئيًا لمن ينظر إلى الجهاز.
         لذلك نوصي بعدم كتابة معلومات حساسة في عنوان الموعد.
       </p>
 
@@ -132,21 +137,22 @@
 
       <h3>5. الروابط والتطبيقات الخارجية</h3>
       <p>
-        لا يفتح مواعيدي WhatsApp أو البريد الإلكتروني أو Google Play أو قائمة المشاركة إلا بعد إجراء صريح من المستخدم.
+        لا يفتح مواعيدي WhatsApp أو البريد الإلكتروني أو Google Play أو App Store أو قائمة المشاركة إلا بعد إجراء صريح من المستخدم.
         عند الانتقال إلى تطبيق أو خدمة خارجية، تسري سياسة وممارسات مشغّل تلك الخدمة.
         لا يستلم مواعيدي نسخة من الرسالة أو المحتوى الذي يختار المستخدم إرساله عبر خدمة خارجية.
       </p>
 
       <h3>6. الاحتفاظ والحذف</h3>
       <p>
-        تبقى المواعيد والإعدادات محفوظة على الجهاز حتى يحذف المستخدم الموعد، أو يمسح بيانات التطبيق من إعدادات Android، أو يزيل التطبيق.
-        يوفر التطبيق حذف كل موعد من شاشة تعديله. لا يوجد حساب مستخدم أو بيانات محفوظة على خوادمنا لطلب حذفها.
+        يمكنك حذف كل موعد من شاشة تعديله. يزيل حذف التطبيق من الجهاز بياناته المحلية، ويمكنك أيضًا مسحها من إعدادات Android.
+        لا يوجد حساب مستخدم أو بيانات محفوظة على خوادمنا لطلب حذفها.
       </p>
 
       <h3>7. الأمان والنسخ الاحتياطي</h3>
       <p>
-        يعتمد التطبيق على عزل Android وحماية الجهاز لبياناته المحلية. لا ينشئ مواعيدي نسخًا احتياطية سحابية للمواعيد،
-        ويطلب الإصدار الإنتاجي من Android استبعاد بيانات التطبيق من النسخ الاحتياطي ونقل الجهاز.
+        يعتمد التطبيق على عزل التطبيقات وحماية الجهاز لبياناته المحلية. لا يشغّل مواعيدي خدمة مزامنة أو نسخ احتياطي خاصة به.
+        يطلب الإصدار الإنتاجي من Android استبعاد بيانات التطبيق من النسخ الاحتياطي ونقل الجهاز.
+        على iPhone وiPad، قد تُضمَّن بيانات التطبيق في النسخة الاحتياطية للجهاز، مثل iCloud Backup، بحسب إعدادات النسخ الاحتياطي لدى المستخدم.
       </p>
 
       <h3>8. حسابات المستخدمين والأطفال</h3>
@@ -160,7 +166,12 @@
         قد نحدّث هذه السياسة عند تغيّر وظائف التطبيق أو متطلباته. سيظهر تاريخ السريان الجديد في أعلى السياسة.
       </p>
 
-      <h3>10. التواصل</h3>
+      <h3 id="support-ar">10. الدعم والتواصل</h3>
+      <p>
+        على iPhone أو iPad، افتح إعدادات مواعيدي في النظام لتفعيل الإشعارات.
+        على iOS وiPadOS 26 فأحدث، اسمح أيضًا للمنبّه ليتمكن من الرنين عند قفل الجهاز أو تفعيل الوضع الصامت.
+        تأكد من أن خيار «في وقت الموعد» مفعّل للموعد الذي تريد تذكيرًا به.
+      </p>
       <p>
         لأسئلة الخصوصية أو الدعم، تواصل مع Z99 AI Tech (Z99AI) عبر:
         <a href="mailto:z99.p.t.ai@gmail.com">z99.p.t.ai@gmail.com</a>.
@@ -177,12 +188,12 @@
 
       <h3>1. Summary</h3>
       <p class="notice">
-        Mawaeidi does not collect your personal data, send your appointments to a server, or share them with anyone.
+        Mawaeidi does not collect your personal data or send your appointments to the developer's servers or to third parties.
         The app contains no ads, advertising trackers, or usage analytics.
       </p>
 
       <h3>2. Data stored on your device</h3>
-      <p>The app stores only the following data locally on your device:</p>
+      <p>The app stores the following data in its local storage on your device:</p>
       <ul>
         <li>Appointment titles, notes, dates, times, colors, and alarm settings.</li>
         <li>Calendar, first-day-of-week, time-format, and app setup preferences.</li>
@@ -194,7 +205,7 @@
       </p>
 
       <h3>3. Notifications and alarms</h3>
-      <p>Mawaeidi uses the following permissions only for appointments created by the user:</p>
+      <p>On Android, Mawaeidi uses the following permissions for appointments created by the user:</p>
       <ul>
         <li><strong>Notifications:</strong> to show the alarm and its controls.</li>
         <li><strong>Exact alarms:</strong> to start an appointment alarm at the user-selected time.</li>
@@ -202,7 +213,13 @@
         <li><strong>Start at boot:</strong> to reschedule alarms after the phone restarts.</li>
       </ul>
       <p>
-        An appointment title may appear on the lock screen while its alarm is ringing and may be visible to anyone
+        On iPhone and iPad running iOS or iPadOS 26 or later, Mawaeidi uses AlarmKit with your permission to
+        schedule a system alarm. If AlarmKit is unavailable or the alarm cannot be scheduled, the app can use
+        a local notification according to your notification permission. The Apple operating system processes
+        scheduling details on your device, including the appointment title and reminder time.
+      </p>
+      <p>
+        An appointment title may appear in an alarm or notification on the lock screen and may be visible to anyone
         looking at the device. We therefore recommend that you do not put sensitive information in an appointment title.
       </p>
 
@@ -215,23 +232,24 @@
 
       <h3>5. External links and apps</h3>
       <p>
-        Mawaeidi opens WhatsApp, email, Google Play, or the system share sheet only after an explicit user action.
+        Mawaeidi opens WhatsApp, email, Google Play, the App Store, or the system share sheet only after an explicit user action.
         When you move to another app or service, that provider's privacy policy and practices apply. Mawaeidi does not
         receive a copy of a message or other content that you choose to send through an external service.
       </p>
 
       <h3>6. Retention and deletion</h3>
       <p>
-        Appointments and settings remain on the device until you delete an appointment, clear Mawaeidi's app data in
-        Android settings, or uninstall the app. You can delete each appointment from its edit screen. Mawaeidi has no
-        user account and stores no server-side user data that would require an account deletion request.
+        You can delete each appointment from its edit screen. Deleting the app removes its local data from the device.
+        On Android, you can also clear Mawaeidi's app data in system settings. Mawaeidi has no user account and stores
+        no server-side user data that would require an account deletion request.
       </p>
 
       <h3>7. Security and backups</h3>
       <p>
-        The app relies on Android app isolation and device protections for its local data. Mawaeidi does not create
-        cloud backups of appointments. The production release asks Android to exclude app data from cloud backup and
-        device-to-device transfer.
+        The app relies on the operating system's app isolation and device protections for its local data. Mawaeidi
+        does not operate a sync or backup service. The production release asks Android to exclude app data from
+        backup and device-to-device transfer. On iPhone and iPad, the operating system may include app data in device
+        backups, such as iCloud Backup, depending on the user's backup settings.
       </p>
 
       <h3>8. Accounts and children</h3>
@@ -246,7 +264,12 @@
         the top of the policy.
       </p>
 
-      <h3>10. Contact</h3>
+      <h3 id="support-en">10. Support and contact</h3>
+      <p>
+        On iPhone or iPad, open Mawaeidi in Settings to enable notifications. On iOS and iPadOS 26 or later,
+        grant alarm permission as well for alarms that can sound with the device locked or in Silent Mode.
+        Make sure the appointment has its alarm set to At appointment time.
+      </p>
       <p>
         For privacy or support questions, contact Z99 AI Tech (Z99AI) at
         <a href="mailto:z99.p.t.ai@gmail.com">z99.p.t.ai@gmail.com</a>.
